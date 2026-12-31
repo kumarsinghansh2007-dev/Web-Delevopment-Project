@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RailYatra - Train Ticket Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navigation Bar -->
+  <header class="header">
+    <!-- Left Circular Logo -->
+    <a href="#" class="logo" aria-label="RailYatra Home">
+      <svg viewBox="0 0 80 80" width="60" height="60">
+        <circle cx="40" cy="40" r="38" fill="#213d77"/>
+        <circle cx="40" cy="40" r="32" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="3 2"/>
+        <rect x="28" y="23" width="24" height="24" rx="5" fill="#fff"/>
+        <rect x="31" y="27" width="18" height="9" rx="2" fill="#213d77"/>
+        <circle cx="34" cy="41" r="2" fill="#fb792b"/>
+        <circle cx="46" cy="41" r="2" fill="#fb792b"/>
+        <text x="40" y="61" text-anchor="middle" fill="#fff" font-size="9" font-weight="bold">RAILYATRA</text>
+      </svg>
+    </a>
+
+    <!-- Center Links -->
+    <div class="nav-wrap">
+      <div class="top-bar">
+        <span>31-Dec-2026 [21:31:21]</span> |
+        <a href="#">A<sup>-</sup></a> | <a href="#">A</a> | <a href="#">A<sup>+</sup></a> |
+        <a href="#">हिंदी</a>
+        <a href="#" class="beta-btn">Explore New Beta Website &rarr;</a>
+      </div>
+
+      <nav class="main-nav">
+        <a href="#" class="home-icon" aria-label="Home">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="#888"><path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3l9-8z"/></svg>
+        </a>
+        <a href="#" class="navy-btn">LOGIN / REGISTER</a>
+        <a href="#" class="active">TRAINS</a>
+        <a href="#">MEALS</a>
+        <a href="#" class="navy-btn">Upto 10% Cashback</a>
+        <a href="#" class="wallet">E-WALLET</a>
+        <a href="#">ALERTS</a>
+        <a href="#">OTHER SERVICES</a>
+        <a href="#">CONTACT US</a>
+      </nav>
+    </div>
+
+    <!-- Right Brand Logo -->
+    <a href="#" class="logo" aria-label="RailYatra">
+      <svg viewBox="0 0 90 75" width="64" height="54">
+        <path d="M14 40 C12 16, 42 8, 72 16" fill="none" stroke="#213d77" stroke-width="4" stroke-linecap="round"/>
+        <path d="M18 48 C42 56, 70 50, 78 28" fill="none" stroke="#213d77" stroke-width="4" stroke-linecap="round"/>
+        <text x="45" y="42" text-anchor="middle" fill="#213d77" font-size="28" font-weight="900" font-style="italic">RY</text>
+        <text x="45" y="68" text-anchor="middle" fill="#213d77" font-size="11" font-weight="800" letter-spacing="1">RAILYATRA</text>
+      </svg>
+    </a>
+  </header>
+
+  <!-- Promotional Banner -->
+  <section class="banner-wrap">
+    <div class="banner">
+      <div class="banner-brand">
+        <strong>RailFest '26</strong>
+        <small>Travel | Culture | Heritage</small>
+      </div>
+      <div class="banner-pill">
+        Scenic Routes | Cultural Rail Tours<br>
+        Festival Specials | Student Passes
+      </div>
+      <div class="banner-art" aria-hidden="true">
+        <span class="dot d1"></span>
+        <span class="dot d2"></span>
+        <span class="dot d3"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hero Section with Train Background & Booking Card -->
+  <main class="hero">
+    <div class="booking-card">
+      <!-- Twin Top Tabs -->
+      <div class="tabs">
+        <a href="#">&#9745; PNR STATUS</a>
+        <a href="#">&#9776; CHARTS / VACANCY</a>
+      </div>
+
+      <!-- Ticket Search Form (HTML Only) -->
+      <form class="ticket-form" action="#" method="get">
+        <h2>BOOK TICKET</h2>
+
+        <div class="station-row">
+          <div class="input-box">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="#213d77"><path d="M21 3L3 10.5l6.8 2.6L12.5 21z"/></svg>
+            <input type="text" placeholder="From" name="from">
+          </div>
+          <span class="swap">&#8646;</span>
+          <div class="input-box">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="#213d77"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+            <input type="text" placeholder="To" name="to">
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div class="field">
+            <label for="date">DD/MM/YYYY *</label>
+            <div class="input-box">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="#213d77"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V10h14v10z"/></svg>
+              <input id="date" type="text" value="31/12/2026" name="date">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="class">Class</label>
+            <div class="input-box select-box">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="#213d77"><path d="M20 6h-4V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2zm-6 0h-4V4h4v2z"/></svg>
+              <select id="class" name="class">
+                <option>All Classes</option>
+                <option>AC First Class (1A)</option>
+                <option>AC 2 Tier (2A)</option>
+                <option>AC 3 Tier (3A)</option>
+                <option>AC Chair Car (CC)</option>
+                <option>Sleeper (SL)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div class="field">
+            <label for="quota">Quota</label>
+            <div class="input-box select-box">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="#213d77"><path d="M3 3h8v8H3zm10 0h8v8h-8zM3 13h8v8H3zm10 0h8v8h-8z"/></svg>
+              <select id="quota" name="quota">
+                <option>GENERAL</option>
+                <option>LADIES</option>
+                <option>SENIOR CITIZEN</option>
+                <option>TATKAL</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="concession">Concession Type</label>
+            <div class="input-box select-box">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="#213d77"><path d="M3 3h8v8H3zm10 0h8v8h-8zM3 13h8v8H3zm10 0h8v8h-8z"/></svg>
+              <select id="concession" name="concession">
+                <option>None</option>
+                <option>Student Pass</option>
+                <option>Divyaangjan</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <label class="check-row">
+          <input type="checkbox" name="flexible">
+          <span>Flexible With Date</span>
+        </label>
+
+        <button type="submit" class="search-btn">Search Trains</button>
+      </form>
+    </div>
+
+    <!-- Hero Title over Sky -->
+    <div class="hero-text">
+      <h1>RAILYATRA EXPRESS</h1>
+      <p>Comfort | Speed | Reliability</p>
+    </div>
+  </main>
+
+  <!-- Simple Footer -->
+  <footer class="footer">
+    <p><strong>RailYatra Express</strong> &mdash;  Not affiliated with IRCTC or Indian Railways.</p>
+  </footer>
+
+</body>
+</html>
